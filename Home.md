@@ -1,1 +1,1 @@
-Welcome to the mbot_simulation wiki!
+[Simulator Setup](simulator_setup)
